@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Advanced Attendance System</title>
+  <link rel="stylesheet" href="pro.css">
+
+  <!-- PDF Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+<div class="container" id="sheet">
+
+  <h2>Attendance Sheet</h2>
+
+  <!-- Class Info -->
+  <input type="text" id="className" placeholder="Class Name">
+  <input type="text" id="lecturer" placeholder="Lecturer Name">
+  <input type="time" id="time">
+  <input type="date" id="date">
+
+  <!-- Add Student -->
+  <div class="add">
+    <input type="text" id="studentName" placeholder="Student Name">
+    <button onclick="addStudent()">Add</button>
+  </div>
+
+  <!-- Table -->
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Present</th>
+        <th>Absent</th>
+        <th>Leave</th>
+      </tr>
+    </thead>
+    <tbody id="body"></tbody>
+  </table>
+
+  <!-- Stats -->
+  <div class="stats">
+    <p>Present: <span id="presentCount">0</span></p>
+    <p>Absent: <span id="absentCount">0</span></p>
+    <p>Leave: <span id="leaveCount">0</span></p>
+  </div>
+
+  <!-- Buttons -->
+  <div class="buttons">
+    <button onclick="saveAttendance()">Save</button>
+    <button onclick="downloadPDF()">Save as PDF</button>
+    <button onclick="downloadCSV()">Save as Excel</button>
+  </div>
+
+</div>
+
+<script src="pro.js"></script>
+</body>
+</html>

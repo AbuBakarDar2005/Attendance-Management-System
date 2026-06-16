@@ -1,0 +1,162 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Background */
+body {
+  background: linear-gradient(135deg, #0f4c81, #1e90ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Container */
+.container {
+  width: 95%;
+  max-width: 900px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  color: #0f4c81;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #1e90ff;
+  box-shadow: 0 0 5px rgba(30,144,255,0.4);
+}
+
+/* Add Section */
+.add {
+  display: flex;
+  gap: 10px;
+}
+
+.add input {
+  flex: 1;
+}
+
+/* Buttons */
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+/* Primary Button */
+button {
+  background: #1e90ff;
+  color: white;
+}
+
+button:hover {
+  background: #0f4c81;
+  transform: translateY(-2px);
+}
+
+/* Special Buttons (Pink Accent) */
+.buttons button:nth-child(2) {
+  background: #ff4d8d;
+}
+
+.buttons button:nth-child(2):hover {
+  background: #d6336c;
+}
+
+.buttons button:nth-child(3) {
+  background: #ff7eb3;
+}
+
+.buttons button:nth-child(3):hover {
+  background: #e64980;
+}
+
+/* Table */
+table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+/* Table Header */
+th {
+  background: #0f4c81;
+  color: white;
+  padding: 12px;
+}
+
+/* Table Cells */
+td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+/* Zebra Rows */
+tr:nth-child(even) {
+  background: #f8fbff;
+}
+
+/* Hover Effect */
+tr:hover {
+  background: #e6f2ff;
+  transition: 0.3s;
+}
+
+/* Radio Buttons */
+input[type="radio"] {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+/* Buttons Section */
+.buttons {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
